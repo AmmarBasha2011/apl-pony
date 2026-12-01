@@ -1,0 +1,20 @@
+{
+  "name": "pony",
+  "package": "pony",
+  "version": "1.0.0",
+  "title": "مكتبة pony — ORM بايثوني للغة APL",
+  "description": "ORM بايثوني. كلمات عربية للغة APL تلف حزمة pony.",
+  "entry": "pony_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pony"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pony"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pony"
+}
