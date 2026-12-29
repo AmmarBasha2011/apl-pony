@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة pony للغة APL
 
 ORM بايثوني. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pony`.
